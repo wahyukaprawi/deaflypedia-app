@@ -21,6 +21,14 @@ abstract final class AppColors {
   static const Color navInactive = Color(0xFF999999);
   static const Color lockedCircle = Color(0xFFF1F1F1);
   static const Color progressTrack = Color(0xFFE0E0E0);
+  static const Color lessonTrack = Color(0xFFE9E9E9);
+  static const Color iconMuted = Color(0xFFA1A1A1);
+  static const Color optionBorder = Color(0xFFD9D9D9);
+  static const Color vocabularyBorder = Color(0xFFD8D8D8);
+  static const Color chipBorder = Color(0xFFDCDCDC);
+  static const Color chipPlaceholder = Color(0xFFEAEAEA);
+  static const Color divider = Color(0xFFEBEBEB);
+  static const Color blankLine = Color(0xFFE7E7E7);
 
   static const Color shimmerBase = Color(0xFFEBEBEB);
   static const Color shimmerHighlight = Color(0xFFF5F6F6);

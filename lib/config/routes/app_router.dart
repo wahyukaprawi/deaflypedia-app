@@ -7,7 +7,10 @@ import 'package:deaflypedia_v2/features/auth/presentation/pages/onboarding_finis
 import 'package:deaflypedia_v2/features/auth/presentation/pages/onboarding_page.dart';
 import 'package:deaflypedia_v2/features/auth/presentation/pages/splash_page.dart';
 import 'package:deaflypedia_v2/features/home/presentation/pages/home_shell_page.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/models/lesson_args.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/pages/lesson_list_page.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/pages/lesson_page.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/pages/lesson_result_page.dart';
 import 'package:go_router/go_router.dart';
 
 abstract final class AppRouter {
@@ -49,6 +52,20 @@ abstract final class AppRouter {
               state.extra is String ? null : AppRoutes.home,
           builder: (context, state) =>
               LessonListPage(categoryId: state.extra! as String),
+        ),
+        GoRoute(
+          path: AppRoutes.lesson,
+          redirect: (context, state) =>
+              state.extra is LessonArgs ? null : AppRoutes.home,
+          builder: (context, state) =>
+              LessonPage(args: state.extra! as LessonArgs),
+        ),
+        GoRoute(
+          path: AppRoutes.lessonResult,
+          redirect: (context, state) =>
+              state.extra is LessonResultArgs ? null : AppRoutes.home,
+          builder: (context, state) =>
+              LessonResultPage(args: state.extra! as LessonResultArgs),
         ),
       ],
     );

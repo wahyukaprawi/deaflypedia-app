@@ -1,5 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:deaflypedia_v2/core/constants/firestore_collections.dart';
+import 'package:deaflypedia_v2/core/util/lesson_order.dart';
 import 'package:deaflypedia_v2/features/auth/data/models/user_model.dart';
 
 abstract interface class UserRemoteDataSource {
@@ -54,13 +55,4 @@ class UserRemoteDataSourceImpl implements UserRemoteDataSource {
 
     await batch.commit();
   }
-}
-
-List<String> sortLessonIds(Iterable<String> ids) {
-  int number(String id) =>
-      int.tryParse(RegExp(r'(\d+)$').firstMatch(id)?.group(1) ?? '') ?? 0;
-  return ids.toList()..sort((a, b) {
-    final byNumber = number(a).compareTo(number(b));
-    return byNumber != 0 ? byNumber : a.compareTo(b);
-  });
 }

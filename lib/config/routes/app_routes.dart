@@ -11,7 +11,7 @@ abstract final class AppRoutes {
   static const String profile = '/profile';
   static const String lessonList = '/lessons';
   static const String lesson = '/lesson';
-  static const String lessonResult = '/lesson/result';
+  static const String lessonResult = '/lesson-result';
 
   static const Set<String> public = {
     splash,

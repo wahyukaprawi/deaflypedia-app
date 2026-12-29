@@ -19,6 +19,16 @@ import 'package:deaflypedia_v2/features/home/domain/usecases/home_coach_mark_use
 import 'package:deaflypedia_v2/features/home/domain/usecases/watch_category_progress_usecase.dart';
 import 'package:deaflypedia_v2/features/home/domain/usecases/watch_user_stats_usecase.dart';
 import 'package:deaflypedia_v2/features/home/presentation/bloc/beranda_cubit.dart';
+import 'package:deaflypedia_v2/features/lesson/data/data_sources/lesson_remote_data_source.dart';
+import 'package:deaflypedia_v2/features/lesson/data/repository/lesson_repository_impl.dart';
+import 'package:deaflypedia_v2/features/lesson/domain/repository/lesson_repository.dart';
+import 'package:deaflypedia_v2/features/lesson/domain/usecases/get_lesson_detail_usecase.dart';
+import 'package:deaflypedia_v2/features/lesson/domain/usecases/get_next_lesson_usecase.dart';
+import 'package:deaflypedia_v2/features/lesson/domain/usecases/submit_lesson_result_usecase.dart';
+import 'package:deaflypedia_v2/features/lesson/domain/usecases/watch_lessons_usecase.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson/lesson_bloc.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson_list/lesson_list_cubit.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson_result/lesson_result_cubit.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -29,6 +39,7 @@ Future<void> configureDependencies() async {
   await _initCore();
   _initAuth();
   _initHome();
+  _initLesson();
 }
 
 Future<void> _initCore() async {
@@ -91,6 +102,27 @@ void _initHome() {
         claimDailyBonus: sl(),
         isCoachMarkShown: sl(),
         markCoachMarkShown: sl(),
+      ),
+    );
+}
+
+void _initLesson() {
+  sl
+    ..registerLazySingleton<LessonRemoteDataSource>(
+      () => LessonRemoteDataSourceImpl(sl(), sl()),
+    )
+    ..registerLazySingleton<LessonRepository>(() => LessonRepositoryImpl(sl()))
+    ..registerLazySingleton(() => WatchLessonsUseCase(sl()))
+    ..registerLazySingleton(() => GetLessonDetailUseCase(sl()))
+    ..registerLazySingleton(() => SubmitLessonResultUseCase(sl()))
+    ..registerLazySingleton(() => GetNextLessonUseCase(sl()))
+    ..registerFactory(() => LessonListCubit(sl()))
+    ..registerFactory(() => LessonResultCubit(sl()))
+    ..registerFactoryParam<LessonBloc, LessonRef, void>(
+      (lesson, _) => LessonBloc(
+        lesson: lesson,
+        getLessonDetail: sl(),
+        submitLessonResult: sl(),
       ),
     );
 }
