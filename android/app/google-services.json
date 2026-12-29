@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873012973835",
+    "project_id": "deaflypedia-app-d22bf",
+    "storage_bucket": "deaflypedia-app-d22bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873012973835:android:607c4ad7a8d700f66b920e",
+        "android_client_info": {
+          "package_name": "com.ravenclawcode.deaflypedia_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb94fRrmk2uo75-2zPVIDuE4UeytKAJoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

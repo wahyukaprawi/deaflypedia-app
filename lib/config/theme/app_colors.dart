@@ -1,0 +1,27 @@
+import 'package:material_ui/material_ui.dart';
+
+/// Warna Deaflypedia (diambil dari V1).
+abstract final class AppColors {
+  // Brand
+  static const Color primary = Color(0xFF118611);
+  static const Color primaryDark = Color(0xFF006400);
+  static const Color primaryLight = Color(0xFF4CAF50);
+  static const Color primarySoft = Color(0xFFC2EABD);
+  static const Color primaryDisabled = Color(0xFF87C286);
+  static const Color primaryDisabledDark = Color(0xFF7EB17E);
+
+  // Neutral
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color offWhite = Color(0xFFFEFEFD);
+  static const Color black = Color(0xFF000000);
+  static const Color textSecondary = Color(0xFF646960);
+  static const Color textMuted = Color(0xFF74737A);
+  static const Color textHint = Color(0xFF818682);
+  static const Color border = Color(0xFFDADCD9);
+  static const Color track = Color(0xFFF0F0F0);
+
+  // Status
+  static const Color error = Color(0xFFEA4C3B);
+  static const Color errorDark = Color(0xFFD92D20);
+  static const Color errorSoft = Color(0xFFFEE4E2);
+}

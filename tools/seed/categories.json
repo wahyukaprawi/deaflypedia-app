@@ -1,0 +1,1537 @@
+[
+  {
+    "id": "orang & keluarga",
+    "order": "1",
+    "iconLockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_family_lock_mt1jwz.png",
+    "iconUnlockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_family_unlock_wmxknl.png",
+    "lessons": [
+      {
+        "id": "lesson_1",
+        "lessonTitle": "Pelajaran 1",
+        "lessonDescription": "Belajar kosakata dasar",
+        "content": [
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bapak_rgphha.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Bapak"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ibu_enhdmq.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Ibu"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ibu_enhdmq.mp4",
+            "options": [
+              "Bapak",
+              "Ibu"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/anak_tjjc6g.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Anak"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bayi_g3otza.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Bayi"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/anak_tjjc6g.mp4",
+            "options": [
+              "Bayi",
+              "Anak"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kakek_ifopr6.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Kakek"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/nenek_hxintm.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Nenek"
+          },
+          {
+            "correctOptionIndex": 0,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/nenek_nlwpwi.gif",
+                "text": "Nenek"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kakek_bjoyhm.gif",
+                "text": "Kakek"
+              }
+            ],
+            "questionText": "Nenek",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/saudara_z5tjos.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Saudara"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/teman_ygbyps.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Teman"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/teman_vozjkq.gif",
+                "text": "Teman"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/saudara_bu2bio.gif",
+                "text": "Saudara"
+              }
+            ],
+            "questionText": "Saudara",
+            "type": "gif_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_2",
+        "lessonTitle": "Pelajaran 2",
+        "lessonDescription": "Belajar kosakata ikonik",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kakek_ifopr6.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bapak_aaba2e.png",
+                "text": "Bapak"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kakek_tflhtn.png",
+                "text": "Kakek"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ibu_enhdmq.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/nenek_pg89dw.png",
+                "text": "Nenek"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ibu_nf3oui.png",
+                "text": "Ibu"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/anak_tjjc6g.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bayi_lrrrta.png",
+                "text": "Bayi"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/anak_lsbnyi.png",
+                "text": "Anak"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/saudara_ir36gi.png",
+                "text": "Saudara"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/teman_bbuwlb.png",
+                "text": "Teman"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/saudara_bu2bio.gif",
+                "text": "Saudara"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/teman_vozjkq.gif",
+                "text": "Teman"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/anak_lsbnyi.png",
+                "text": "Anak"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bayi_lrrrta.png",
+                "text": "Bayi"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bayi_qlzcgt.gif",
+                "text": "Bayi"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/anak_freew7.gif",
+                "text": "Anak"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_3",
+        "lessonTitle": "Pelajaran 3",
+        "lessonDescription": "Mari berlatih!",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Nenek dan _____ suka bermain dengan saya",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kakek_ifopr6.mp4",
+            "options": [
+              "teman",
+              "kakek"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "_____ saya kerja di kantor",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bapak_rgphha.mp4",
+            "options": [
+              "Bapak",
+              "Kakek"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Adik saya masih kecil, dia seorang _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bayi_g3otza.mp4",
+            "options": [
+              "adik",
+              "bayi"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctAnswer": "Ibu",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ibu_enhdmq.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Teman",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/teman_ygbyps.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Anak",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/anak_tjjc6g.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ekspresi umum",
+    "order": "2",
+    "iconLockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_expression_lock_bytujx.png",
+    "iconUnlockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_expression_unlock_i69cdu.png",
+    "lessons": [
+      {
+        "id": "lesson_1",
+        "lessonTitle": "Pelajaran 1",
+        "lessonDescription": "Belajar kosakata dasar",
+        "content": [
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/oke_d2tmn7.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Oke"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/maaf_ykq0oh.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Maaf"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/oke_d2tmn7.mp4",
+            "options": [
+              "Oke",
+              "Maaf"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/betul_h1jgte.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Betul"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/salah_gmhs6s.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Salah"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/betul_h1jgte.mp4",
+            "options": [
+              "Salah",
+              "Betul"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/sakit_zcs6cl.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Sakit"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/lelah_jtgnym.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Lelah"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sakit_eowpin.gif",
+                "text": "Sakit"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/lelah_bhmoby.gif",
+                "text": "Lelah"
+              }
+            ],
+            "questionText": "Lelah",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/sibuk_qsnowp.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Sibuk"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/tidak_apa-apa_z2bkdt.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Tidak Apa-apa"
+          },
+          {
+            "correctOptionIndex": 0,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/tidak_apa-apa_ph3avi.gif",
+                "text": "Tidak Apa-apa"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sibuk_enw3re.gif",
+                "text": "Sibuk"
+              }
+            ],
+            "questionText": "Tidak Apa-apa",
+            "type": "gif_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_2",
+        "lessonTitle": "Pelajaran 2",
+        "lessonDescription": "Belajar kosakata ikonik",
+        "content": [
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/salah_gmhs6s.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/salah_ooi9w9.png",
+                "text": "Salah"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/oke_dduupc.png",
+                "text": "Oke"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/betul_h1jgte.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/salah_ooi9w9.png",
+                "text": "Salah"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/betul_em6iog.png",
+                "text": "Betul"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/maaf_ykq0oh.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sibuk_kcoarr.png",
+                "text": "Sibuk"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/maaf_zh4vfu.png",
+                "text": "Maaf"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/lelah_awkmcd.png",
+                "text": "Lelah"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/tidak_apa-apa_a8r4b2.png",
+                "text": "Tidak Apa-apa"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/tidak_apa-apa_ph3avi.gif",
+                "text": "Tidak Apa-apa"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/lelah_bhmoby.gif",
+                "text": "Lelah"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/betul_em6iog.png",
+                "text": "Betul"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/salah_ooi9w9.png",
+                "text": "Salah"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/betul_e5xstj.gif",
+                "text": "Betul"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/salah_lfnyxf.gif",
+                "text": "Salah"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_3",
+        "lessonTitle": "Pelajaran 3",
+        "lessonDescription": "Mari berlatih!",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "_____ saya tidak sengaja mendorongmu",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/maaf_ykq0oh.mp4",
+            "options": [
+              "Oke",
+              "Maaf"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Guru bilang _____ setelah saya menjawab benar",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/betul_h1jgte.mp4",
+            "options": [
+              "salah",
+              "betul"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Saya merasa _____ setelah bermain seharian",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/lelah_jtgnym.mp4",
+            "options": [
+              "lelah",
+              "sakit"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctAnswer": "Maaf",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/maaf_ykq0oh.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Lelah",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/lelah_jtgnym.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Sibuk",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/sibuk_qsnowp.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sekolah & aktivitas belajar",
+    "order": "3",
+    "iconLockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_school_lock_d8ncgr.png",
+    "iconUnlockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_school_unlock_ginhgj.png",
+    "lessons": [
+      {
+        "id": "lesson_1",
+        "lessonTitle": "Pelajaran 1",
+        "lessonDescription": "Belajar kosakata dasar",
+        "content": [
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/guru_fbg8if.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Guru"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/murid_qsszrv.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Murid"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/guru_fbg8if.mp4",
+            "options": [
+              "Guru",
+              "Murid"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/mulai_r6klba.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Mulai"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/terakhir_vrzxnl.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Terakhir"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/terakhir_vrzxnl.mp4",
+            "options": [
+              "Terakhir",
+              "Mulai"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bertanya_vgacif.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Bertanya"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/latihan_fk6qrc.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Latihan"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/latihan_c7yhyt.gif",
+                "text": "Latihan"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bertanya_vlbqjw.gif",
+                "text": "Bertanya"
+              }
+            ],
+            "questionText": "Bertanya",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/sulit_ue9wru.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Sulit"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/lama_foweof.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Lama"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sulit_hetkgy.gif",
+                "text": "Sulit"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/lama_y3tykc.gif",
+                "text": "Lama"
+              }
+            ],
+            "questionText": "Lama",
+            "type": "gif_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_2",
+        "lessonTitle": "Pelajaran 2",
+        "lessonDescription": "Belajar kosakata ikonik",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/murid_qsszrv.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/guru_ykuabj.png",
+                "text": "Guru"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/murid_zyxkh6.png",
+                "text": "Murid"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/terakhir_vrzxnl.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/terakhir_vzie7m.png",
+                "text": "Terakhir"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/mulai_kyuese.png",
+                "text": "Mulai"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/sulit_ue9wru.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sulit_ingzdc.png",
+                "text": "Sulit"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/latihan_slwlcq.png",
+                "text": "Latihan"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sama_wcsynw.png",
+                "text": "Sama"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/beda_fgmsxf.png",
+                "text": "Beda"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/beda_nedgtt.gif",
+                "text": "Beda"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sama_d3dhj5.gif",
+                "text": "Sama"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/latihan_slwlcq.png",
+                "text": "Latihan"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sulit_ingzdc.png",
+                "text": "Sulit"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/sulit_hetkgy.gif",
+                "text": "Sulit"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/latihan_c7yhyt.gif",
+                "text": "Latihan"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_3",
+        "lessonTitle": "Pelajaran 3",
+        "lessonDescription": "Mari berlatih!",
+        "content": [
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Saya ingin _____ sebelum ujian",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/latihan_fk6qrc.mp4",
+            "options": [
+              "latihan",
+              "sulit"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Jawaban saya _____ dengan teman",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/lama_foweof.mp4",
+            "options": [
+              "sama",
+              "beda"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Pelajaran akan _____ saat guru masuk kelas",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/mulai_r6klba.mp4",
+            "options": [
+              "terakhir",
+              "mulai"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctAnswer": "Guru",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/guru_fbg8if.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Murid",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/murid_qsszrv.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Bertanya",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bertanya_vgacif.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pertanyaan dasar",
+    "order": "4",
+    "iconLockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_question_lock_q8mwv9.png",
+    "iconUnlockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_question_unlock_oagxo5.png",
+    "lessons": [
+      {
+        "id": "lesson_1",
+        "lessonTitle": "Pelajaran 1",
+        "lessonDescription": "Belajar kosakata dasar",
+        "content": [
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/apa_xbwvpf.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Apa"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/siapa_xw2aik.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Siapa"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/apa_xbwvpf.mp4",
+            "options": [
+              "Siapa",
+              "Apa"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/dimana_nyaacs.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Dimana"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kapan_ceczum.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Kapan"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/dimana_nyaacs.mp4",
+            "options": [
+              "Dimana",
+              "Kapan"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kenapa_rwepsy.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Kenapa"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bagaimana_brgspd.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Bagaimana"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bagaimana_edegey.gif",
+                "text": "Bagaimana"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kenapa_gf21yi.gif",
+                "text": "Kenapa"
+              }
+            ],
+            "questionText": "Kenapa",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/berapa_wtympk.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Berapa"
+          },
+          {
+            "correctOptionIndex": 0,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/apa_dnbmca.gif",
+                "text": "Apa"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/berapa_kyqxlo.gif",
+                "text": "Berapa"
+              }
+            ],
+            "questionText": "Apa",
+            "type": "gif_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_2",
+        "lessonTitle": "Pelajaran 2",
+        "lessonDescription": "Belajar kosakata ikonik",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/siapa_xw2aik.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/dimana_eqgsue.png",
+                "text": "Dimana"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/siapa_tl4yia.png",
+                "text": "Siapa"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kapan_ceczum.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kapan_zhkmor.png",
+                "text": "Kapan"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/berapa_dtv5ii.png",
+                "text": "Berapa"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bagaimana_brgspd.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/apa_x2c5px.png",
+                "text": "Apa"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bagaimana_sju74d.png",
+                "text": "Bagaimana"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kenapa_kmft5h.png",
+                "text": "Kenapa"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bagaimana_sju74d.png",
+                "text": "Bagaimana"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/bagaimana_edegey.gif",
+                "text": "Bagaimana"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kenapa_gf21yi.gif",
+                "text": "Kenapa"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/siapa_tl4yia.png",
+                "text": "Siapa"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/berapa_dtv5ii.png",
+                "text": "Berapa"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/siapa_tthexi.gif",
+                "text": "Siapa"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/berapa_kyqxlo.gif",
+                "text": "Berapa"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_3",
+        "lessonTitle": "Pelajaran 3",
+        "lessonDescription": "Mari berlatih!",
+        "content": [
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "_____ namamu?",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/siapa_xw2aik.mp4",
+            "options": [
+              "Apa",
+              "Siapa"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Kita belajar _____ hari ini?",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/apa_xbwvpf.mp4",
+            "options": [
+              "dimana",
+              "apa"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Ayah bekerja di _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/dimana_nyaacs.mp4",
+            "options": [
+              "dimana",
+              "kapan"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctAnswer": "Kenapa",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kenapa_rwepsy.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Bagaimana",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/bagaimana_brgspd.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Berapa",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/berapa_wtympk.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "warna",
+    "order": "5",
+    "iconLockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_colors_lock_lc3b9t.png",
+    "iconUnlockUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ic_colors_unlock_kdkms5.png",
+    "lessons": [
+      {
+        "id": "lesson_1",
+        "lessonTitle": "Pelajaran 1",
+        "lessonDescription": "Belajar kosakata dasar",
+        "content": [
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/merah_lcnczq.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Merah"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/biru_roaqix.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Biru"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/merah_lcnczq.mp4",
+            "options": [
+              "Biru",
+              "Merah"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kuning_sbn3dj.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Kuning"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/hijau_zpxtql.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Hijau"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/hijau_zpxtql.mp4",
+            "options": [
+              "Kuning",
+              "Hijau"
+            ],
+            "questionText": "Ayo tebak, ini kata apa?",
+            "type": "quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/putih_iofu7o.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Putih"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/hitam_aofnvn.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Hitam"
+          },
+          {
+            "correctOptionIndex": 0,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/putih_p33j06.gif",
+                "text": "Putih"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hitam_trggm4.gif",
+                "text": "Hitam"
+              }
+            ],
+            "questionText": "Putih",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/abu-abu_dqyd8z.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Abu-abu"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/jingga_qsqya3.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Jingga"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/abu-abu_jjs5cn.gif",
+                "text": "Abu-abu"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/jingga_jfmyks.gif",
+                "text": "Jingga"
+              }
+            ],
+            "questionText": "Jingga",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/merah_muda_xlsgah.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Merah Muda"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ungu_hkq1g5.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Ungu"
+          },
+          {
+            "correctOptionIndex": 0,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ungu_ilgxeq.gif",
+                "text": "Ungu"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/merah_muda_u4qgll.gif",
+                "text": "Merah Muda"
+              }
+            ],
+            "questionText": "Ungu",
+            "type": "gif_quiz"
+          },
+          {
+            "contentTitle": "Belajar kosakata baru!",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/coklat_v7mrsf.mp4",
+            "type": "vocabulary",
+            "vocabularyText": "Coklat"
+          },
+          {
+            "correctOptionIndex": 1,
+            "options": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hijau_t7vfjf.gif",
+                "text": "Hitam"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/coklat_frkre9.gif",
+                "text": "Coklat"
+              }
+            ],
+            "questionText": "Coklat",
+            "type": "gif_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_2",
+        "lessonTitle": "Pelajaran 2",
+        "lessonDescription": "Belajar kosakata ikonik",
+        "content": [
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kuning_sbn3dj.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kuning_qmds0f.png",
+                "text": " Kuning"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hijau_nvlxyh.png",
+                "text": "Hijau"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/biru_roaqix.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/coklat_qxdosx.png",
+                "text": "Coklat"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/biru_bnqcrh.png",
+                "text": "Biru"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ungu_hkq1g5.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/merah_muda_jttzmn.png",
+                "text": "Merah Muda"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ungu_ggvqzn.png",
+                "text": "Ungu"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/putih_iofu7o.mp4",
+            "options": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/putih_b71168.png",
+                "text": "Putih"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/abu-abu_dsesxe.png",
+                "text": "Abu-abu"
+              }
+            ],
+            "questionText": "Menurutmu, ini kata apa?",
+            "type": "gif_image_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kuning_qmds0f.png",
+                "text": "Kuning"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/merah_hg8sa7.png",
+                "text": "Merah"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/kuning_exzgih.gif",
+                "text": "Kuning"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/merah_ud4a5s.gif",
+                "text": "Merah"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/putih_b71168.png",
+                "text": "Putih"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hijau_nvlxyh.png",
+                "text": "Hijau"
+              }
+            ],
+            "correctMatches": {
+              "0": 1,
+              "1": 0
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hijau_t7vfjf.gif",
+                "text": "Hijau"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/putih_p33j06.gif",
+                "text": "Putih"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ungu_ggvqzn.png",
+                "text": "Ungu"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/coklat_qxdosx.png",
+                "text": "Coklat"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/ungu_ilgxeq.gif",
+                "text": "Ungu"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/coklat_frkre9.gif",
+                "text": "Coklat"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          },
+          {
+            "bottomItems": [
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/abu-abu_dsesxe.png",
+                "text": "Abu-abu"
+              },
+              {
+                "imageUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hitam_ghfwvc.png",
+                "text": "Hitam"
+              }
+            ],
+            "correctMatches": {
+              "0": 0,
+              "1": 1
+            },
+            "questionText": "Cocokkan pasangan yang benar",
+            "topItems": [
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/abu-abu_jjs5cn.gif",
+                "text": "Abu-abu"
+              },
+              {
+                "gifUrl": "https://res.cloudinary.com/dqyicvxey/image/upload/hitam_trggm4.gif",
+                "text": "Hitam"
+              }
+            ],
+            "type": "gif_image_matching_quiz"
+          }
+        ]
+      },
+      {
+        "id": "lesson_3",
+        "lessonTitle": "Pelajaran 3",
+        "lessonDescription": "Mari berlatih!",
+        "content": [
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Mobil ayah berwarna _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/hitam_aofnvn.mp4",
+            "options": [
+              "hitam",
+              "merah"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 0,
+            "fullPhrase": "Langit pagi terlihat berwarna _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/biru_roaqix.mp4",
+            "options": [
+              "biru",
+              "putih"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Daun di taman berwarna _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/hijau_zpxtql.mp4",
+            "options": [
+              "kuning",
+              "hijau"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctOptionIndex": 1,
+            "fullPhrase": "Topi adik warnanya _____",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/ungu_hkq1g5.mp4",
+            "options": [
+              "merah muda",
+              "ungu"
+            ],
+            "questionText": "Lengkapi kata yang hilang",
+            "type": "gif_missing_word_quiz"
+          },
+          {
+            "correctAnswer": "Kuning",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/kuning_sbn3dj.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Putih",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/putih_iofu7o.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          },
+          {
+            "correctAnswer": "Jingga",
+            "gifUrl": "https://res.cloudinary.com/dqyicvxey/video/upload/jingga_qsqya3.mp4",
+            "questionText": "Tulis kata yang ditunjukkan!",
+            "type": "gif_input_word_quiz"
+          }
+        ]
+      }
+    ]
+  }
+]
