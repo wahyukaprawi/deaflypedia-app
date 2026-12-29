@@ -31,6 +31,8 @@ abstract final class AppColors {
   static const Color blankLine = Color(0xFFE7E7E7);
   static const Color alphabetTile = Color(0xFF369A44);
   static const Color sheetClose = Color(0xFFF5F6F6);
+  static const Color link = Color(0xFF03A9F4);
+  static const Color versionText = Color(0xFF999999);
 
   static const Color shimmerBase = Color(0xFFEBEBEB);
   static const Color shimmerHighlight = Color(0xFFF5F6F6);

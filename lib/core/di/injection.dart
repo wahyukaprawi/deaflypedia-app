@@ -1,4 +1,5 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:deaflypedia_v2/core/services/app_info.dart';
 import 'package:deaflypedia_v2/core/storage/prefs_service.dart';
 import 'package:deaflypedia_v2/features/alphabet/data/data_sources/alphabet_remote_data_source.dart';
 import 'package:deaflypedia_v2/features/alphabet/data/repository/alphabet_repository_impl.dart';
@@ -39,6 +40,15 @@ import 'package:deaflypedia_v2/features/lesson/domain/usecases/watch_lessons_use
 import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson/lesson_bloc.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson_list/lesson_list_cubit.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson_result/lesson_result_cubit.dart';
+import 'package:deaflypedia_v2/features/profile/data/data_sources/profile_remote_data_source.dart';
+import 'package:deaflypedia_v2/features/profile/data/repository/profile_repository_impl.dart';
+import 'package:deaflypedia_v2/features/profile/domain/repository/profile_repository.dart';
+import 'package:deaflypedia_v2/features/profile/domain/usecases/delete_account_usecase.dart';
+import 'package:deaflypedia_v2/features/profile/domain/usecases/get_profile_usecase.dart';
+import 'package:deaflypedia_v2/features/profile/domain/usecases/update_avatar_usecase.dart';
+import 'package:deaflypedia_v2/features/profile/domain/usecases/update_profile_usecase.dart';
+import 'package:deaflypedia_v2/features/profile/presentation/bloc/avatar_picker/avatar_picker_cubit.dart';
+import 'package:deaflypedia_v2/features/profile/presentation/bloc/profile/profile_cubit.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -52,15 +62,20 @@ Future<void> configureDependencies() async {
   _initLesson();
   _initLeaderboard();
   _initAlphabet();
+  _initProfile();
 }
 
 Future<void> _initCore() async {
-  final prefs = await SharedPreferences.getInstance();
+  final (prefs, appInfo) = await (
+    SharedPreferences.getInstance(),
+    AppInfo.load(),
+  ).wait;
 
   sl
     ..registerLazySingleton<FirebaseAuth>(() => FirebaseAuth.instance)
     ..registerLazySingleton<FirebaseFirestore>(() => FirebaseFirestore.instance)
     ..registerLazySingleton<SharedPreferences>(() => prefs)
+    ..registerSingleton<AppInfo>(appInfo)
     ..registerLazySingleton<PrefsService>(() => PrefsService(sl()));
 }
 
@@ -161,4 +176,27 @@ void _initAlphabet() {
     )
     ..registerLazySingleton(() => GetAlphabetSignUseCase(sl()))
     ..registerFactory(() => AlphabetDetailCubit(sl()));
+}
+
+void _initProfile() {
+  sl
+    ..registerLazySingleton<ProfileRemoteDataSource>(
+      () => ProfileRemoteDataSourceImpl(sl(), sl()),
+    )
+    ..registerLazySingleton<ProfileRepository>(
+      () => ProfileRepositoryImpl(remote: sl(), prefs: sl()),
+    )
+    ..registerLazySingleton(() => GetProfileUseCase(sl()))
+    ..registerLazySingleton(() => UpdateProfileUseCase(sl()))
+    ..registerLazySingleton(() => UpdateAvatarUseCase(sl()))
+    ..registerLazySingleton(() => DeleteAccountUseCase(sl()))
+    ..registerFactory(
+      () => ProfileCubit(
+        getProfile: sl(),
+        updateProfile: sl(),
+        updateAvatar: sl(),
+        deleteAccount: sl(),
+      ),
+    )
+    ..registerFactory(() => AvatarPickerCubit(sl()));
 }

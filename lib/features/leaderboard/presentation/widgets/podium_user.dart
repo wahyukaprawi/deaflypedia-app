@@ -1,6 +1,6 @@
 import 'package:deaflypedia_v2/core/constants/app_assets.dart';
 import 'package:deaflypedia_v2/features/leaderboard/domain/entities/leaderboard.dart';
-import 'package:deaflypedia_v2/features/leaderboard/presentation/widgets/leaderboard_avatar.dart';
+import 'package:deaflypedia_v2/core/widgets/df_avatar.dart';
 import 'package:deaflypedia_v2/features/leaderboard/presentation/widgets/leaderboard_text_styles.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -31,7 +31,7 @@ class PodiumUser extends StatelessWidget {
           children: [
             Stack(
               children: [
-                LeaderboardAvatar(url: entry.avatarUrl, size: avatarSize),
+                DfAvatar(url: entry.avatarUrl, size: avatarSize),
                 Positioned(
                   bottom: 0,
                   right: 0,

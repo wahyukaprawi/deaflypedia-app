@@ -2,8 +2,8 @@ import 'package:deaflypedia_v2/core/constants/app_assets.dart';
 import 'package:deaflypedia_v2/core/widgets/shimmer/app_shimmer.dart';
 import 'package:material_ui/material_ui.dart';
 
-class LeaderboardAvatar extends StatelessWidget {
-  const LeaderboardAvatar({required this.url, required this.size, super.key});
+class DfAvatar extends StatelessWidget {
+  const DfAvatar({required this.url, required this.size, super.key});
 
   final String? url;
   final double size;

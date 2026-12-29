@@ -4,8 +4,8 @@ import 'package:deaflypedia_v2/core/di/injection.dart';
 import 'package:deaflypedia_v2/features/alphabet/presentation/pages/alphabet_page.dart';
 import 'package:deaflypedia_v2/features/home/presentation/bloc/beranda_cubit.dart';
 import 'package:deaflypedia_v2/features/home/presentation/pages/beranda_page.dart';
-import 'package:deaflypedia_v2/features/home/presentation/widgets/tab_placeholder.dart';
 import 'package:deaflypedia_v2/features/leaderboard/presentation/pages/leaderboard_page.dart';
+import 'package:deaflypedia_v2/features/profile/presentation/pages/profile_page.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
@@ -43,7 +43,7 @@ class _HomeShellPageState extends State<HomeShellPage> {
             BerandaPage(isActive: _index == 0),
             const LeaderboardPage(),
             const AlphabetPage(),
-            const TabPlaceholder(title: 'Profil'),
+            ProfilePage(isActive: _index == 3),
           ],
         ),
         bottomNavigationBar: Theme(

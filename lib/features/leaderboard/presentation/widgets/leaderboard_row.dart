@@ -1,7 +1,7 @@
 import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:deaflypedia_v2/core/constants/app_assets.dart';
 import 'package:deaflypedia_v2/features/leaderboard/domain/entities/leaderboard.dart';
-import 'package:deaflypedia_v2/features/leaderboard/presentation/widgets/leaderboard_avatar.dart';
+import 'package:deaflypedia_v2/core/widgets/df_avatar.dart';
 import 'package:deaflypedia_v2/features/leaderboard/presentation/widgets/leaderboard_text_styles.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -37,7 +37,7 @@ class LeaderboardRow extends StatelessWidget {
             children: [
               Text('${ranked.rank}.', style: LeaderboardTextStyles.rowText),
               const SizedBox(width: 12),
-              LeaderboardAvatar(url: entry.avatarUrl, size: avatarSize),
+              DfAvatar(url: entry.avatarUrl, size: avatarSize),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
