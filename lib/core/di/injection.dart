@@ -10,6 +10,15 @@ import 'package:deaflypedia_v2/features/auth/domain/usecases/get_avatars_usecase
 import 'package:deaflypedia_v2/features/auth/domain/usecases/watch_auth_status_usecase.dart';
 import 'package:deaflypedia_v2/features/auth/presentation/bloc/auth/auth_bloc.dart';
 import 'package:deaflypedia_v2/features/auth/presentation/bloc/onboarding/onboarding_cubit.dart';
+import 'package:deaflypedia_v2/features/home/data/data_sources/home_local_data_source.dart';
+import 'package:deaflypedia_v2/features/home/data/data_sources/home_remote_data_source.dart';
+import 'package:deaflypedia_v2/features/home/data/repository/home_repository_impl.dart';
+import 'package:deaflypedia_v2/features/home/domain/repository/home_repository.dart';
+import 'package:deaflypedia_v2/features/home/domain/usecases/claim_daily_bonus_usecase.dart';
+import 'package:deaflypedia_v2/features/home/domain/usecases/home_coach_mark_usecases.dart';
+import 'package:deaflypedia_v2/features/home/domain/usecases/watch_category_progress_usecase.dart';
+import 'package:deaflypedia_v2/features/home/domain/usecases/watch_user_stats_usecase.dart';
+import 'package:deaflypedia_v2/features/home/presentation/bloc/beranda_cubit.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -19,6 +28,7 @@ final GetIt sl = GetIt.instance;
 Future<void> configureDependencies() async {
   await _initCore();
   _initAuth();
+  _initHome();
 }
 
 Future<void> _initCore() async {
@@ -55,5 +65,32 @@ void _initAuth() {
     ..registerFactory(() => AuthBloc(sl()))
     ..registerFactory(
       () => OnboardingCubit(getAvatars: sl(), completeOnboarding: sl()),
+    );
+}
+
+void _initHome() {
+  sl
+    ..registerLazySingleton<HomeRemoteDataSource>(
+      () => HomeRemoteDataSourceImpl(sl(), sl()),
+    )
+    ..registerLazySingleton<HomeLocalDataSource>(
+      () => HomeLocalDataSourceImpl(sl()),
+    )
+    ..registerLazySingleton<HomeRepository>(
+      () => HomeRepositoryImpl(remote: sl(), local: sl()),
+    )
+    ..registerLazySingleton(() => WatchUserStatsUseCase(sl()))
+    ..registerLazySingleton(() => WatchCategoryProgressUseCase(sl()))
+    ..registerLazySingleton(() => ClaimDailyBonusUseCase(sl()))
+    ..registerLazySingleton(() => IsHomeCoachMarkShownUseCase(sl()))
+    ..registerLazySingleton(() => MarkHomeCoachMarkShownUseCase(sl()))
+    ..registerFactory(
+      () => BerandaCubit(
+        watchUserStats: sl(),
+        watchCategoryProgress: sl(),
+        claimDailyBonus: sl(),
+        isCoachMarkShown: sl(),
+        markCoachMarkShown: sl(),
+      ),
     );
 }

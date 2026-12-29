@@ -16,6 +16,11 @@ abstract final class AppColors {
   static const Color textHint = Color(0xFF818682);
   static const Color border = Color(0xFFDADCD9);
   static const Color track = Color(0xFFF0F0F0);
+  static const Color cardBorder = Color(0xFFEEEEEE);
+  static const Color cardShadow = Color.fromARGB(255, 232, 236, 243);
+  static const Color navInactive = Color(0xFF999999);
+  static const Color lockedCircle = Color(0xFFF1F1F1);
+  static const Color progressTrack = Color(0xFFE0E0E0);
 
   static const Color shimmerBase = Color(0xFFEBEBEB);
   static const Color shimmerHighlight = Color(0xFFF5F6F6);

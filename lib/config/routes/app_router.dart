@@ -6,7 +6,8 @@ import 'package:deaflypedia_v2/features/auth/presentation/pages/introduction_pag
 import 'package:deaflypedia_v2/features/auth/presentation/pages/onboarding_finish_page.dart';
 import 'package:deaflypedia_v2/features/auth/presentation/pages/onboarding_page.dart';
 import 'package:deaflypedia_v2/features/auth/presentation/pages/splash_page.dart';
-import 'package:deaflypedia_v2/features/home/presentation/pages/home_page.dart';
+import 'package:deaflypedia_v2/features/home/presentation/pages/home_shell_page.dart';
+import 'package:deaflypedia_v2/features/lesson/presentation/pages/lesson_list_page.dart';
 import 'package:go_router/go_router.dart';
 
 abstract final class AppRouter {
@@ -40,7 +41,14 @@ abstract final class AppRouter {
         ),
         GoRoute(
           path: AppRoutes.home,
-          builder: (context, state) => const HomePage(),
+          builder: (context, state) => const HomeShellPage(),
+        ),
+        GoRoute(
+          path: AppRoutes.lessonList,
+          redirect: (context, state) =>
+              state.extra is String ? null : AppRoutes.home,
+          builder: (context, state) =>
+              LessonListPage(categoryId: state.extra! as String),
         ),
       ],
     );

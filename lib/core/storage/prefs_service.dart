@@ -5,7 +5,7 @@ class PrefsService {
 
   final SharedPreferences _prefs;
 
-  static String _homeCoachMarkKey(String uid) => 'home_coach_mark_shown_$uid';
+  static String _homeCoachMarkKey(String uid) => 'coach_mark_shown_$uid';
 
   bool isHomeCoachMarkShown(String uid) =>
       _prefs.getBool(_homeCoachMarkKey(uid)) ?? false;

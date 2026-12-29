@@ -4,6 +4,7 @@ import 'package:deaflypedia_v2/config/routes/app_routes.dart';
 import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:deaflypedia_v2/config/theme/app_text_styles.dart';
 import 'package:deaflypedia_v2/core/constants/app_assets.dart';
+import 'package:deaflypedia_v2/core/util/text_format.dart';
 import 'package:deaflypedia_v2/core/widgets/df_button.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -21,14 +22,6 @@ class OnboardingFinishPage extends StatelessWidget {
 
   static List<String> get _specialNames =>
       _encodedNames.map((e) => utf8.decode(base64.decode(e))).toList();
-
-  static String capitalize(String text) => text
-      .split(' ')
-      .map((word) {
-        if (word.isEmpty) return '';
-        return word[0].toUpperCase() + word.substring(1).toLowerCase();
-      })
-      .join(' ');
 
   @override
   Widget build(BuildContext context) {
@@ -50,7 +43,7 @@ class OnboardingFinishPage extends StatelessWidget {
                 ),
                 const SizedBox(height: 40),
                 Text(
-                  'Selamat Datang, ${capitalize(username)}!',
+                  'Selamat Datang, ${capitalizeWords(username)}!',
                   style: AppTextStyles.heading,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
