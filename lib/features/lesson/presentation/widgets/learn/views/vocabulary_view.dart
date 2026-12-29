@@ -2,7 +2,7 @@ import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:deaflypedia_v2/features/lesson/domain/entities/lesson_content.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/common/lesson_pill_button.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/learn_text_styles.dart';
-import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/lesson_video.dart';
+import 'package:deaflypedia_v2/core/widgets/sign_video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class VocabularyView extends StatelessWidget {
@@ -27,7 +27,7 @@ class VocabularyView extends StatelessWidget {
           SizedBox(
             width: double.infinity,
             height: 275,
-            child: LessonVideo(url: url),
+            child: SignVideo(url: url),
           ),
         const SizedBox(height: 30),
         Padding(

@@ -2,7 +2,7 @@ import 'package:deaflypedia_v2/features/lesson/domain/entities/lesson_content.da
 import 'package:deaflypedia_v2/features/lesson/presentation/bloc/lesson/lesson_bloc.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/answer_caption.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/learn_text_styles.dart';
-import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/lesson_video.dart';
+import 'package:deaflypedia_v2/core/widgets/sign_video.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/views/choice_option_style.dart';
 import 'package:deaflypedia_v2/features/lesson/presentation/widgets/learn/views/quiz_view_props.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -24,7 +24,7 @@ class TextChoiceView extends StatelessWidget {
         const SizedBox(height: 20),
         if (content.videoUrl case final url?)
           VideoWithCaption(
-            video: LessonVideo(url: url),
+            video: SignVideo(url: url),
             showAnswer: state.hasAnswered,
             answer: content.correctText,
           ),

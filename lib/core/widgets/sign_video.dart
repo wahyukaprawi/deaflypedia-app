@@ -3,17 +3,23 @@ import 'package:deaflypedia_v2/core/widgets/shimmer/app_shimmer.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:video_player/video_player.dart';
 
-class LessonVideo extends StatefulWidget {
-  const LessonVideo({required this.url, this.height = 275, super.key});
+class SignVideo extends StatefulWidget {
+  const SignVideo({
+    required this.url,
+    this.height = 275,
+    this.iconSize = 32,
+    super.key,
+  });
 
   final String url;
   final double height;
+  final double iconSize;
 
   @override
-  State<LessonVideo> createState() => _LessonVideoState();
+  State<SignVideo> createState() => _SignVideoState();
 }
 
-class _LessonVideoState extends State<LessonVideo> {
+class _SignVideoState extends State<SignVideo> {
   late VideoPlayerController _controller;
   bool _muted = true;
   bool _failed = false;
@@ -25,7 +31,7 @@ class _LessonVideoState extends State<LessonVideo> {
   }
 
   @override
-  void didUpdateWidget(covariant LessonVideo oldWidget) {
+  void didUpdateWidget(covariant SignVideo oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.url != widget.url) {
       _controller.dispose();
@@ -106,7 +112,7 @@ class _LessonVideoState extends State<LessonVideo> {
             icon: Icon(
               _muted ? Icons.volume_off : Icons.volume_up,
               color: AppColors.white,
-              size: 32,
+              size: widget.iconSize,
             ),
             onPressed: _toggleMute,
           ),

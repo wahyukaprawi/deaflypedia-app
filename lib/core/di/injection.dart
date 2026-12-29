@@ -1,5 +1,10 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:deaflypedia_v2/core/storage/prefs_service.dart';
+import 'package:deaflypedia_v2/features/alphabet/data/data_sources/alphabet_remote_data_source.dart';
+import 'package:deaflypedia_v2/features/alphabet/data/repository/alphabet_repository_impl.dart';
+import 'package:deaflypedia_v2/features/alphabet/domain/repository/alphabet_repository.dart';
+import 'package:deaflypedia_v2/features/alphabet/domain/usecases/get_alphabet_sign_usecase.dart';
+import 'package:deaflypedia_v2/features/alphabet/presentation/bloc/alphabet_detail_cubit.dart';
 import 'package:deaflypedia_v2/features/auth/data/data_sources/auth_remote_data_source.dart';
 import 'package:deaflypedia_v2/features/auth/data/data_sources/avatar_remote_data_source.dart';
 import 'package:deaflypedia_v2/features/auth/data/data_sources/user_remote_data_source.dart';
@@ -46,6 +51,7 @@ Future<void> configureDependencies() async {
   _initHome();
   _initLesson();
   _initLeaderboard();
+  _initAlphabet();
 }
 
 Future<void> _initCore() async {
@@ -143,4 +149,16 @@ void _initLeaderboard() {
     )
     ..registerLazySingleton(() => WatchLeaderboardUseCase(sl()))
     ..registerFactory(() => LeaderboardCubit(sl()));
+}
+
+void _initAlphabet() {
+  sl
+    ..registerLazySingleton<AlphabetRemoteDataSource>(
+      () => AlphabetRemoteDataSourceImpl(sl()),
+    )
+    ..registerLazySingleton<AlphabetRepository>(
+      () => AlphabetRepositoryImpl(sl()),
+    )
+    ..registerLazySingleton(() => GetAlphabetSignUseCase(sl()))
+    ..registerFactory(() => AlphabetDetailCubit(sl()));
 }

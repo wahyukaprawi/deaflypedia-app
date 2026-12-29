@@ -1,6 +1,7 @@
 import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:deaflypedia_v2/core/constants/app_assets.dart';
 import 'package:deaflypedia_v2/core/di/injection.dart';
+import 'package:deaflypedia_v2/features/alphabet/presentation/pages/alphabet_page.dart';
 import 'package:deaflypedia_v2/features/home/presentation/bloc/beranda_cubit.dart';
 import 'package:deaflypedia_v2/features/home/presentation/pages/beranda_page.dart';
 import 'package:deaflypedia_v2/features/home/presentation/widgets/tab_placeholder.dart';
@@ -41,7 +42,7 @@ class _HomeShellPageState extends State<HomeShellPage> {
           children: [
             BerandaPage(isActive: _index == 0),
             const LeaderboardPage(),
-            const TabPlaceholder(title: 'Alphabet'),
+            const AlphabetPage(),
             const TabPlaceholder(title: 'Profil'),
           ],
         ),
