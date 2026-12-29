@@ -2,12 +2,6 @@ import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:deaflypedia_v2/config/theme/app_text_styles.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Tombol utama Deaflypedia. Menggantikan CustomButton, CustomButtonOff,
-/// CustomButtonCheck(Off), CustomButtonNextQuiz & CustomButtonNextVocabulary V1.
-///
-/// - `onPressed == null` → tampil disabled (warna hijau pudar).
-/// - `showArrow` → bulatan panah di kanan (gaya tombol onboarding).
-/// - `color` → warna custom (mis. merah saat jawaban salah di quiz).
 class DfButton extends StatelessWidget {
   const DfButton({
     required this.label,

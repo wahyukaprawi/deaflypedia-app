@@ -1,7 +1,6 @@
 import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Progress bar hijau beranimasi (0.0 – 1.0).
 class DfProgressBar extends StatelessWidget {
   const DfProgressBar({required this.value, this.height = 22, super.key});
 

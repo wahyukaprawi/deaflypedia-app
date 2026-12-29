@@ -1,8 +1,5 @@
 import 'package:deaflypedia_v2/core/error/failures.dart';
 
-/// Hasil dari use case / repository: [Success] atau [Fail].
-///
-/// Use case tidak pernah melempar exception ke presentation.
 sealed class Result<T> {
   const Result();
 

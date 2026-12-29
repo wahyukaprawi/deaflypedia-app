@@ -5,8 +5,6 @@ import 'package:deaflypedia_v2/core/error/result.dart';
 import 'package:firebase_auth/firebase_auth.dart' as fb;
 import 'package:flutter/foundation.dart';
 
-/// Dipakai di RepositoryImpl: menjalankan [action] dan memetakan semua
-/// exception (Firebase / [AppException]) menjadi [Failure].
 Future<Result<T>> guard<T>(Future<T> Function() action) async {
   try {
     return Success(await action());

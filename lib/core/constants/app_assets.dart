@@ -1,6 +1,4 @@
-/// Path asset lokal (pengganti `utils/assert_image.dart` di V1).
 abstract final class AppAssets {
-  // Images
   static const String illustration1 = 'assets/images/ilustrasi1.png';
   static const String illustration2 = 'assets/images/ilustrasi2.png';
   static const String illustration3 = 'assets/images/ilustrasi3.png';
@@ -10,7 +8,6 @@ abstract final class AppAssets {
   static const String bgLesson = 'assets/images/bg_lesson.png';
   static const String defaultImage = 'assets/images/default_image.png';
 
-  // Icons
   static const String icLogo = 'assets/icons/ic_logo.png';
   static const String icCheck = 'assets/icons/ic_check.png';
   static const String icCircleCheck = 'assets/icons/ic_circle_check.png';

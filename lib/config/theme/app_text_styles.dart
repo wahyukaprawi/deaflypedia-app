@@ -2,7 +2,6 @@ import 'package:deaflypedia_v2/config/theme/app_colors.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Style teks standar (Poppins), dirangkum dari ukuran yang dipakai di V1.
 abstract final class AppTextStyles {
   static TextStyle get brand => GoogleFonts.poppins(
     fontSize: 30,

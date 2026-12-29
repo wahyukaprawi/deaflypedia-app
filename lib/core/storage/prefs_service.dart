@@ -1,7 +1,5 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Pembungkus SharedPreferences. Key disamakan dengan V1 agar data
-/// lokal user lama tetap terbaca.
 class PrefsService {
   const PrefsService(this._prefs);
 
@@ -15,6 +13,5 @@ class PrefsService {
   Future<void> setHomeCoachMarkShown(String uid) =>
       _prefs.setBool(_homeCoachMarkKey(uid), true);
 
-  /// Dipanggil saat logout (akun dihapus).
   Future<void> clearUser(String uid) => _prefs.remove(_homeCoachMarkKey(uid));
 }

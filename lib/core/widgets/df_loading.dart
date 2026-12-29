@@ -3,12 +3,9 @@ import 'package:deaflypedia_v2/config/theme/app_text_styles.dart';
 import 'package:deaflypedia_v2/core/constants/app_assets.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Kartu loading (logo bergoyang + "Mohon tunggu").
 class DfLoading extends StatefulWidget {
   const DfLoading({super.key});
 
-  /// Tampilkan sebagai dialog yang tidak bisa ditutup user.
-  /// Tutup dengan `Navigator.of(context).pop()`.
   static Future<void> show(BuildContext context) => showDialog<void>(
     context: context,
     barrierDismissible: false,

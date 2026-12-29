@@ -1,9 +1,5 @@
 import 'package:deaflypedia_v2/config/env/flavor.dart';
 
-/// Konfigurasi per flavor.
-///
-/// Saat ini dev dan prod masih memakai Firebase project yang sama (prod),
-/// karena project dev belum dipisahkan.
 final class AppEnv {
   const AppEnv._({
     required this.flavor,

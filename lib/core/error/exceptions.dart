@@ -1,5 +1,3 @@
-/// Exception yang dilempar oleh data source, lalu dipetakan menjadi
-/// [Failure] di repository (lihat `guard`).
 sealed class AppException implements Exception {
   const AppException([this.message]);
 

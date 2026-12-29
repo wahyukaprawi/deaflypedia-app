@@ -1,4 +1,3 @@
-/// Nama koleksi & field Firestore (schema sama dengan V1).
 abstract final class FirestoreCollections {
   static const String users = 'users';
   static const String progress = 'progress';
