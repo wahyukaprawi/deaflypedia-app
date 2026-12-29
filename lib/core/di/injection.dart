@@ -19,6 +19,11 @@ import 'package:deaflypedia_v2/features/home/domain/usecases/home_coach_mark_use
 import 'package:deaflypedia_v2/features/home/domain/usecases/watch_category_progress_usecase.dart';
 import 'package:deaflypedia_v2/features/home/domain/usecases/watch_user_stats_usecase.dart';
 import 'package:deaflypedia_v2/features/home/presentation/bloc/beranda_cubit.dart';
+import 'package:deaflypedia_v2/features/leaderboard/data/data_sources/leaderboard_remote_data_source.dart';
+import 'package:deaflypedia_v2/features/leaderboard/data/repository/leaderboard_repository_impl.dart';
+import 'package:deaflypedia_v2/features/leaderboard/domain/repository/leaderboard_repository.dart';
+import 'package:deaflypedia_v2/features/leaderboard/domain/usecases/watch_leaderboard_usecase.dart';
+import 'package:deaflypedia_v2/features/leaderboard/presentation/bloc/leaderboard_cubit.dart';
 import 'package:deaflypedia_v2/features/lesson/data/data_sources/lesson_remote_data_source.dart';
 import 'package:deaflypedia_v2/features/lesson/data/repository/lesson_repository_impl.dart';
 import 'package:deaflypedia_v2/features/lesson/domain/repository/lesson_repository.dart';
@@ -40,6 +45,7 @@ Future<void> configureDependencies() async {
   _initAuth();
   _initHome();
   _initLesson();
+  _initLeaderboard();
 }
 
 Future<void> _initCore() async {
@@ -125,4 +131,16 @@ void _initLesson() {
         submitLessonResult: sl(),
       ),
     );
+}
+
+void _initLeaderboard() {
+  sl
+    ..registerLazySingleton<LeaderboardRemoteDataSource>(
+      () => LeaderboardRemoteDataSourceImpl(sl()),
+    )
+    ..registerLazySingleton<LeaderboardRepository>(
+      () => LeaderboardRepositoryImpl(sl()),
+    )
+    ..registerLazySingleton(() => WatchLeaderboardUseCase(sl()))
+    ..registerFactory(() => LeaderboardCubit(sl()));
 }
