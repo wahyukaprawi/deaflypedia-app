@@ -7,6 +7,7 @@ abstract final class AppAssets {
   static const String bgAlphabet = 'assets/images/bg_alphabet.png';
   static const String bgLesson = 'assets/images/bg_lesson.png';
   static const String defaultImage = 'assets/images/default_image.png';
+  static const String noConnection = 'assets/images/no_connection.png';
 
   static const String icLogo = 'assets/icons/ic_logo.png';
   static const String icCheck = 'assets/icons/ic_check.png';

@@ -76,9 +76,7 @@ abstract final class AppRouter {
       case AuthStatus.unknown:
         return location == AppRoutes.splash ? null : AppRoutes.splash;
       case AuthStatus.authenticated:
-        return location == AppRoutes.splash || location == AppRoutes.intro
-            ? AppRoutes.home
-            : null;
+        return location == AppRoutes.splash ? AppRoutes.home : null;
       case AuthStatus.unauthenticated:
         return AppRoutes.public.contains(location) ? null : AppRoutes.splash;
     }

@@ -163,4 +163,37 @@ void main() {
 
     expect(find.text('Tidak ada pelajaran yang tersedia'), findsOneWidget);
   });
+
+  testWidgets('layar terkunci selama jeda coach mark pengguna baru', (
+    tester,
+  ) async {
+    final onError = FlutterError.onError;
+    FlutterError.onError = (details) {
+      if (details.exceptionAsString().contains('overflowed')) return;
+      onError?.call(details);
+    };
+    addTearDown(() => FlutterError.onError = onError);
+    when(isShown.call).thenReturn(false);
+    when(markShown.call).thenAnswer((_) async {});
+    when(() => claim(any())).thenAnswer((_) async => const Success(true));
+    final stats = StreamController<UserStats>();
+    addTearDown(stats.close);
+    await pump(
+      tester,
+      stats: stats.stream,
+      categories: Stream.value(tProgress),
+    );
+    await tester.pump();
+    stats.add(tStats);
+    await tester.pump();
+    await tester.pump();
+
+    await tester.tap(find.text('Kumpulkan'), warnIfMissed: false);
+    await tester.pump();
+    verifyNever(() => claim(any()));
+
+    await tester.pump(const Duration(seconds: 3));
+    await tester.pump(const Duration(seconds: 1));
+    verify(markShown.call).called(1);
+  });
 }

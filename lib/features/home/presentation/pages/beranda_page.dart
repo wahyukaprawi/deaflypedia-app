@@ -29,6 +29,7 @@ class _BerandaPageState extends State<BerandaPage> {
   final StatsCardKeys _keys = StatsCardKeys();
   final BonusToast _toast = BonusToast();
   bool _coachMarkChecked = false;
+  OverlayEntry? _tapBlocker;
 
   @override
   void didUpdateWidget(covariant BerandaPage oldWidget) {
@@ -39,6 +40,7 @@ class _BerandaPageState extends State<BerandaPage> {
   @override
   void dispose() {
     _toast.hide();
+    _removeTapBlocker();
     super.dispose();
   }
 
@@ -49,11 +51,21 @@ class _BerandaPageState extends State<BerandaPage> {
     final cubit = context.read<BerandaCubit>();
     if (!cubit.shouldShowCoachMark) return;
 
+    _tapBlocker = OverlayEntry(
+      builder: (_) => const AbsorbPointer(child: SizedBox.expand()),
+    );
+    Overlay.of(context, rootOverlay: true).insert(_tapBlocker!);
     await Future<void>.delayed(BerandaPage.coachMarkDelay);
+    _removeTapBlocker();
     if (!mounted || _keys.card.currentContext == null) return;
 
     await cubit.markCoachMarkShown();
     if (mounted) HomeCoachMark.show(context, _keys);
+  }
+
+  void _removeTapBlocker() {
+    _tapBlocker?.remove();
+    _tapBlocker = null;
   }
 
   void _onCategoryTap(CategoryProgress item) {

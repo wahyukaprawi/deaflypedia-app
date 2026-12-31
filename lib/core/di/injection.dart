@@ -1,4 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:connectivity_plus/connectivity_plus.dart';
+import 'package:deaflypedia_v2/core/network/network_cubit.dart';
+import 'package:deaflypedia_v2/core/network/network_info.dart';
 import 'package:deaflypedia_v2/core/services/app_info.dart';
 import 'package:deaflypedia_v2/core/storage/prefs_service.dart';
 import 'package:deaflypedia_v2/features/alphabet/data/data_sources/alphabet_remote_data_source.dart';
@@ -76,7 +79,10 @@ Future<void> _initCore() async {
     ..registerLazySingleton<FirebaseFirestore>(() => FirebaseFirestore.instance)
     ..registerLazySingleton<SharedPreferences>(() => prefs)
     ..registerSingleton<AppInfo>(appInfo)
-    ..registerLazySingleton<PrefsService>(() => PrefsService(sl()));
+    ..registerLazySingleton<PrefsService>(() => PrefsService(sl()))
+    ..registerLazySingleton<Connectivity>(Connectivity.new)
+    ..registerLazySingleton<NetworkInfo>(() => NetworkInfoImpl(sl()))
+    ..registerFactory(() => NetworkCubit(sl()));
 }
 
 void _initAuth() {

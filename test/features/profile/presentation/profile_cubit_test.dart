@@ -153,4 +153,24 @@ void main() {
     expect(picker.toggle(1), isNull);
     expect(picker.state.selectedIndex, isNull);
   });
+
+  test(
+    'avatar yang sedang dipakai langsung terpilih saat sheet dibuka',
+    () async {
+      final getAvatars = MockGetAvatars();
+      when(() => getAvatars(const NoParams())).thenAnswer(
+        (_) async => const Success([
+          Avatar(id: '1', url: 'a.png'),
+          Avatar(id: '2', url: 'b.png'),
+        ]),
+      );
+      final picker = AvatarPickerCubit(getAvatars);
+
+      await picker.load(currentUrl: 'b.png');
+      expect(picker.state.selectedIndex, 1);
+
+      await picker.load();
+      expect(picker.state.selectedIndex, 1);
+    },
+  );
 }

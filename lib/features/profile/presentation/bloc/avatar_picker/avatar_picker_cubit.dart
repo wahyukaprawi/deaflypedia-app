@@ -10,17 +10,23 @@ class AvatarPickerCubit extends Cubit<AvatarPickerState> {
   AvatarPickerCubit(this._getAvatars) : super(const AvatarPickerState());
 
   final GetAvatarsUseCase _getAvatars;
+  String? _currentUrl;
 
-  Future<void> load() async {
+  Future<void> load({String? currentUrl}) async {
+    if (currentUrl != null) _currentUrl = currentUrl;
     emit(const AvatarPickerState());
     final result = await _getAvatars(const NoParams());
     if (isClosed) return;
     emit(
       result.when(
-        success: (avatars) => AvatarPickerState(
-          status: AvatarPickerStatus.ready,
-          avatars: avatars,
-        ),
+        success: (avatars) {
+          final index = avatars.indexWhere((a) => a.url == _currentUrl);
+          return AvatarPickerState(
+            status: AvatarPickerStatus.ready,
+            avatars: avatars,
+            selectedIndex: index < 0 ? null : index,
+          );
+        },
         failure: (_) =>
             const AvatarPickerState(status: AvatarPickerStatus.failure),
       ),

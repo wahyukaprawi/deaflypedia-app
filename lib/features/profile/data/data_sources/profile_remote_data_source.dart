@@ -11,6 +11,8 @@ abstract interface class ProfileRemoteDataSource {
 
   Future<void> updateUser(String uid, Map<String, dynamic> data);
 
+  Future<void> ensureOnline(String uid);
+
   Future<void> deleteProgress(String uid);
 
   Future<void> deleteUser(String uid);
@@ -22,6 +24,8 @@ class ProfileRemoteDataSourceImpl implements ProfileRemoteDataSource {
   const ProfileRemoteDataSourceImpl(this._auth, this._firestore);
 
   static const int _batchLimit = 450;
+  static const Duration _onlineTimeout = Duration(seconds: 10);
+  static const GetOptions _fromServer = GetOptions(source: Source.server);
 
   final FirebaseAuth _auth;
   final FirebaseFirestore _firestore;
@@ -45,18 +49,29 @@ class ProfileRemoteDataSourceImpl implements ProfileRemoteDataSource {
       _userRef(uid).update(data);
 
   @override
+  Future<void> ensureOnline(String uid) =>
+      _userRef(uid).get(_fromServer).timeout(_onlineTimeout);
+
+  @override
   Future<void> deleteProgress(String uid) async {
-    final categories = await _userRef(uid)
-        .collection(FirestoreCollections.progress)
-        .get();
+    final progressRef = _userRef(uid).collection(FirestoreCollections.progress);
+    final (progress, categories) = await (
+      progressRef.get(_fromServer),
+      _firestore.collection(FirestoreCollections.categories).get(_fromServer),
+    ).wait;
+    final categoryIds = {
+      ...progress.docs.map((doc) => doc.id),
+      ...categories.docs.map((doc) => doc.id),
+    };
     final refs = <DocumentReference>[];
-    for (final category in categories.docs) {
-      final lessons = await category.reference
+    for (final id in categoryIds) {
+      final categoryRef = progressRef.doc(id);
+      final lessons = await categoryRef
           .collection(FirestoreCollections.lessons)
-          .get();
+          .get(_fromServer);
       refs
         ..addAll(lessons.docs.map((doc) => doc.reference))
-        ..add(category.reference);
+        ..add(categoryRef);
     }
     for (var start = 0; start < refs.length; start += _batchLimit) {
       final batch = _firestore.batch();

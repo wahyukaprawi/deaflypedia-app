@@ -1,3 +1,4 @@
+import 'package:deaflypedia_v2/core/error/exceptions.dart';
 import 'package:deaflypedia_v2/core/error/guard.dart';
 import 'package:deaflypedia_v2/core/error/result.dart';
 import 'package:deaflypedia_v2/core/storage/prefs_service.dart';
@@ -17,6 +18,9 @@ class ProfileRepositoryImpl implements ProfileRepository {
   @override
   Future<Result<UserProfile>> getProfile() => guard(() async {
     final data = await _remote.getUser(_remote.currentUid);
+    if (data == null) {
+      throw const NotFoundException('Data profil tidak ditemukan.');
+    }
     return UserProfileModel.fromMap(data);
   });
 
@@ -36,6 +40,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
   @override
   Future<Result<void>> deleteAccount() => guard(() async {
     final uid = _remote.currentUid;
+    await _remote.ensureOnline(uid);
     try {
       await _remote.deleteProgress(uid);
     } catch (error) {

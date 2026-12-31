@@ -82,7 +82,11 @@ class _ProfileViewState extends State<ProfileView> {
 
   void _changeAvatar() {
     final cubit = context.read<ProfileCubit>();
-    SelectAvatarSheet.show(context, onSelected: cubit.selectAvatar);
+    SelectAvatarSheet.show(
+      context,
+      onSelected: cubit.selectAvatar,
+      currentUrl: cubit.state.profile?.avatarUrl,
+    );
   }
 
   void _onSaveChanged(BuildContext context, ProfileState state) {

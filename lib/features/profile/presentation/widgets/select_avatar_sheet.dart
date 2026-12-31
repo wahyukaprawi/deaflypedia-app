@@ -24,6 +24,7 @@ class SelectAvatarSheet extends StatelessWidget {
   static Future<void> show(
     BuildContext context, {
     required ValueChanged<String> onSelected,
+    String? currentUrl,
   }) {
     return showModalBottomSheet<void>(
       context: context,
@@ -33,7 +34,7 @@ class SelectAvatarSheet extends StatelessWidget {
           bottom: MediaQuery.viewInsetsOf(sheetContext).bottom,
         ),
         child: BlocProvider(
-          create: (_) => sl<AvatarPickerCubit>()..load(),
+          create: (_) => sl<AvatarPickerCubit>()..load(currentUrl: currentUrl),
           child: SelectAvatarSheet(onSelected: onSelected),
         ),
       ),
@@ -215,16 +216,17 @@ class _AvatarOption extends StatelessWidget {
                     width: 3,
                   ),
                 ),
-                child: ColorFiltered(
-                  colorFilter: ColorFilter.mode(
-                    selected
-                        ? AppColors.black.withValues(alpha: 0.3)
-                        : Colors.transparent,
-                    BlendMode.darken,
-                  ),
-                  child: DfAvatar(url: url, size: size),
-                ),
+                child: DfAvatar(url: url, size: size),
               ),
+              if (selected)
+                Container(
+                  width: size,
+                  height: size,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: AppColors.black.withValues(alpha: 0.3),
+                  ),
+                ),
               if (selected)
                 const Image(
                   width: 25,

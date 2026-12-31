@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:deaflypedia_v2/core/error/exceptions.dart';
 import 'package:deaflypedia_v2/core/error/failures.dart';
@@ -29,6 +31,7 @@ Failure mapErrorToFailure(Object error) {
       const NetworkFailure(),
     fb.FirebaseAuthException() => const AuthFailure(),
     FirebaseException(code: 'unavailable') => const NetworkFailure(),
+    TimeoutException() => const NetworkFailure(),
     FirebaseException(code: 'not-found') => const NotFoundFailure(),
     FirebaseException() => const ServerFailure(),
     _ => const UnknownFailure(),
